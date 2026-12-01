@@ -23,7 +23,7 @@ Por tanto, existe la necesidad de facilitar el acceso remoto al catálogo y mejo
 
 ### Objetivo general
 
-Facilitar el acceso de los usuarios al catálogo bibliográfico de la biblioteca y mejorar la gestión de los préstamos mediante servicios de consulta, reserva y renovación online.
+Facilitar el acceso de los usuarios al catálogo bibliográfico de la biblioteca y mejorar la gestión de los préstamos mediante servicios de consulta, reserva y renovación a través de Internet.
 
 ### Objetivos específicos
 
