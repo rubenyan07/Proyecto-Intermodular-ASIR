@@ -9,4 +9,4 @@ Este proyecto tiene como objetivo ampliar el acceso al catálogo y los servicios
 
 ## Documentación
 
-En esta web se recogerá toda la información relacionada con el desarrollo del proyecto.
+En esta web se recogerá toda la información relacionada con el análisis, diseño, implementación y documentación del proyecto.
